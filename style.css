@@ -1,0 +1,92 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body {
+    font-size:0;
+}
+.a{
+    width:100vw;
+    height:100vh;
+}
+
+.a1{
+    position: absolute;
+    left: 4.12vw;
+    top: 9.57vh;
+    width: 7.28vw;
+    height: 20.54vh;
+ }
+
+ .a2{
+    position: absolute;
+    left: 21.83vw;
+    top: 9.57vh;
+    width: 7.28vw;
+    height: 20.54vh;
+ }
+ .a3{
+    position: absolute;
+    left: 39.54vw;
+    top: 9.57vh;
+    width: 7.28vw;
+    height: 20.54vh;
+ }
+
+ .a4{
+    position: absolute;
+    left: 57.25vw;
+    top: 9.57vh;
+    width: 7.28vw;
+    height: 20.54vh;
+ }
+
+ .a5{
+    position: absolute;
+    left: 80.78vw;
+    top: 38.28vh;
+    width: 7.28vw;
+    height: 20.54vh;
+ }
+
+ .a6{
+    position: absolute;
+    left: 4.12vw;
+    top: 38.28vh;
+    width: 7.28vw;
+    height: 20.54vh;
+ }
+
+ .a7{
+    position: absolute;
+    left: 39.54vw;
+    top: 38.28vh;
+    width: 7.28vw;
+    height: 20.54vh;
+ }  
+
+ .a8{
+    position: absolute;
+    left: 57.25vw;
+    top: 38.28vh;
+    width: 7.28vw;
+    height: 20.54vh;
+ }
+
+ .a9{
+    position: absolute;
+    left: 4.06vw;
+    top: 70.00vh;
+    width: 7.28vw;
+    height: 20.54vh;
+ }
+
+ .a10{
+    position: absolute;
+    left: 57.25vw;
+    top: 68.60vh;
+    width: 7.28vw;
+    height: 20.54vh;
+ }
+

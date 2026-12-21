@@ -1,0 +1,60 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    font-size:0;
+}
+
+.b1{
+    width:100vw;
+    height:100vh;
+}
+.f1{
+    position: absolute;
+    left:1.26vw;
+    top:2.65vh;
+    width:21.66vw;
+    height: 30.29vh;
+}
+
+.f2{
+   position: absolute;
+    left: 1.26vw;
+    top: 34.88vh;
+    width: 21.66vw;
+    height: 30.29vh;
+}
+
+.f3{
+    position: absolute;
+    left: 1.26vw;
+    top: 67.06vh;
+    width: 21.66vw;
+    height: 30.29vh;
+}
+
+.f4{
+    position: absolute;
+    left: 77.61vw;
+    top: 2.65vh;
+    width: 21.66vw;
+    height: 30.29vh;
+}
+
+.f5{
+    position: absolute;
+    left: 77.61vw;
+    top: 34.88vh;
+    width: 21.66vw;
+    height: 30.29vh;
+}
+
+.f6{
+    position: absolute;
+    left: 77.61vw;
+    top: 67.06vh;
+    width: 21.66vw;
+    height: 31vh;
+}
